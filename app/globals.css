@@ -5,3 +5,48 @@
 @media(max-width:900px){.hero{padding-left:6vw;padding-right:6vw;gap:20px;min-height:510px}.hero h1{font-size:60px}.art-large{height:225px}.stats-strip{padding-left:5vw;padding-right:5vw}.stats-strip>div{padding-left:12px}.game-grid{grid-template-columns:repeat(2,1fr)}.studio-banner{margin-left:24px;margin-right:24px;padding:42px 5%;gap:25px}}
 @media(max-width:650px){.topbar{height:65px;padding:0 18px}.brand{font-size:16px}.brand-mark{width:31px;height:31px}.nav{display:none;position:absolute;top:64px;left:0;right:0;background:#10101a;border-bottom:1px solid var(--line);padding:18px 22px;align-items:flex-start;flex-direction:column;gap:20px}.nav-open{display:flex}.top-actions{gap:12px;margin-left:auto}.mobile-menu{display:grid;place-items:center}.sign-in{font-size:11px}.button-small{font-size:0;padding:9px 11px;gap:0}.button-small svg{width:17px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:65px 25px 55px;gap:45px}.hero h1{font-size:clamp(53px,13vw,72px);letter-spacing:-3.8px;margin-top:23px}.hero-copy{font-size:14px}.hero-actions{flex-wrap:wrap}.hero-meta{font-size:8px;gap:8px}.hero-visual{width:83%;margin:0 auto 10px}.art-large{height:190px}.hero-card-bottom strong{font-size:15px}.chip-top{right:-14%;top:7%}.chip-bottom{left:-16%;bottom:0}.stats-strip{grid-template-columns:repeat(2,1fr);gap:18px;padding:21px 22px}.stats-strip>div{border:0;padding:0!important}.stats-strip>div:nth-child(odd){border-right:1px solid var(--line)}.stats-strip div>span:last-child{font-size:9px}.section-wrap{padding-left:20px;padding-right:20px}.discover{padding-top:62px;padding-bottom:60px}.section-heading{align-items:flex-start;gap:12px;flex-direction:column}.section-heading h2{font-size:35px}.section-heading p{font-size:11px}.browse-tools{align-items:stretch;flex-direction:column;margin-top:24px}.category-list{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}.category{white-space:nowrap}.search-box{width:100%;height:40px}.game-grid{gap:10px}.game-card{padding:6px}.game-art-wrap .game-art{height:125px}.art-word{font-size:25px;letter-spacing:2px}.art-symbol{font-size:55px}.game-info{padding:10px 3px 8px;gap:4px}.game-info h3{font-size:12px}.game-info p{font-size:8px}.player-count{font-size:8px}.game-foot{padding:8px 3px 2px}.game-foot>span{font-size:8px;padding:4px 6px}.game-foot button{font-size:8px;gap:3px}.studio-banner{margin:0 15px 60px;padding:34px 22px;grid-template-columns:1fr;gap:28px}.studio-copy h2{font-size:34px}.studio-copy>p{font-size:11px}.prompt-preview{max-width:390px;width:100%;margin:auto}.community-row{flex-wrap:wrap;gap:12px;padding-bottom:35px}.community-row>div:nth-child(2){width:calc(100% - 60px);flex:auto}.community-row h3{font-size:12px}.community-row p{font-size:9px;line-height:1.5}.community-row>.text-link{margin-left:56px}.footer{padding:18px;gap:12px;flex-wrap:wrap}.footer>span{order:3;width:100%;font-size:9px}.footer>a:last-child{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Authentication and admin workspace */
+.auth-page,.admin-denied{min-height:100vh;display:grid;place-items:center;padding:28px;background:radial-gradient(ellipse at 50% 0%,rgba(135,75,245,.18),transparent 55%),#0c0b12;color:#f7f5ff}
+.auth-card,.admin-panel{width:min(100%,520px);padding:clamp(24px,5vw,42px);border:1px solid rgba(255,255,255,.1);border-radius:22px;background:#171522;box-shadow:0 24px 80px rgba(0,0,0,.3)}
+.auth-brand{display:inline-flex;align-items:center;gap:2px;color:#fff;text-decoration:none;font-weight:900;letter-spacing:.12em;font-size:21px}
+.auth-brand span{color:#a77aff}
+.auth-eyebrow,.admin-kicker{display:block;margin-top:36px;color:#a77aff;font-size:10px;font-weight:800;letter-spacing:.18em}
+.auth-card h1,.admin-heading h1,.admin-denied h1{margin:10px 0;font-size:clamp(28px,5vw,38px);letter-spacing:-.04em}
+.auth-description,.admin-heading p,.admin-denied p{color:#aaa5bd;line-height:1.7;font-size:14px}
+.auth-form{display:grid;gap:18px;margin-top:28px}
+.auth-form label,.admin-form label{display:grid;gap:8px;color:#d9d5e7;font-size:13px;font-weight:650}
+.auth-form input,.admin-form input,.admin-form textarea,.admin-form select{width:100%;border:1px solid #393447;border-radius:10px;background:#100f18;color:#fff;padding:13px 14px;outline:none;font:inherit}
+.auth-form input:focus,.admin-form input:focus,.admin-form textarea:focus,.admin-form select:focus{border-color:#9560ff;box-shadow:0 0 0 3px rgba(149,96,255,.14)}
+.auth-submit{width:100%;justify-content:center;margin-top:4px}
+.auth-error,.admin-error{color:#ff8e9b;font-size:13px}
+.auth-back{display:inline-block;margin-top:24px;color:#aaa5bd;text-decoration:none;font-size:13px}
+.admin-page{min-height:100vh;background:#0c0b12;color:#f7f5ff;padding-bottom:70px}
+.admin-topbar{height:76px;padding:0 max(24px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.08);background:#11101a}
+.admin-account{display:flex;align-items:center;gap:18px;color:#aaa5bd;font-size:12px}
+.admin-account button,.admin-home-link,.admin-cancel{border:0;background:none;color:#b99aff;text-decoration:none;cursor:pointer;font:inherit}
+.admin-content{width:min(1120px,calc(100% - 40px));margin:48px auto;display:grid;gap:22px}
+.admin-heading{display:flex;justify-content:space-between;align-items:end;gap:20px}
+.admin-heading .admin-kicker,.admin-section-title .admin-kicker{margin-top:0}
+.admin-heading h1{font-size:clamp(30px,5vw,44px)}
+.admin-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.admin-stats>div{padding:20px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:#171522;display:grid;gap:10px}
+.admin-stats span{color:#aaa5bd;font-size:12px}.admin-stats strong{font-size:28px}
+.admin-content .admin-panel{width:100%;box-shadow:none}
+.admin-section-title h2{margin:8px 0 22px;font-size:22px}
+.admin-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.admin-full{grid-column:1/-1}
+.admin-form textarea{resize:vertical}
+.admin-form-actions{display:flex;align-items:center;gap:16px}
+.admin-success{color:#8fe0b0;font-size:13px}
+.admin-empty{color:#aaa5bd}
+.admin-game-list{display:grid}
+.admin-game{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;padding:18px 0;border-top:1px solid rgba(255,255,255,.08);align-items:center}
+.admin-game-main{display:grid;gap:5px;min-width:0}.admin-game-main strong{font-size:15px}.admin-game-main span,.admin-game-main small{color:#aaa5bd;font-size:12px;overflow-wrap:anywhere}
+.status-pill{padding:5px 9px;border-radius:99px;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.status-draft{background:#373044;color:#d0baff}.status-published{background:#173b2c;color:#91e5b4}.status-archived{background:#39343a;color:#c0b9c4}
+.admin-game-actions{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}
+.admin-game-actions button{border:1px solid #40394d;border-radius:8px;background:#211d2d;color:#ddd5f0;padding:7px 11px;font-size:11px;cursor:pointer}
+.admin-game-actions .danger-action{color:#ff9ba5;border-color:#60333d}
+@media(max-width:640px){.admin-stats{grid-template-columns:repeat(2,1fr)}.admin-form{grid-template-columns:1fr}.admin-full{grid-column:auto}.admin-heading{align-items:start;flex-direction:column}.admin-account span{display:none}.admin-game{grid-template-columns:1fr auto}.admin-game-actions{grid-column:1/-1}}
