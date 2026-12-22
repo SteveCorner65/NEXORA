@@ -12,6 +12,7 @@ export default function NeonDriftPage() {
   const [mode, setMode] = useState<"ready" | "playing" | "paused" | "over">("ready");
   const [score, setScore] = useState(0);
   const modeRef = useRef(mode);
+  const resetGame = useRef<(() => void) | null>(null);
   modeRef.current = mode;
 
   useEffect(() => {
@@ -81,6 +82,7 @@ export default function NeonDriftPage() {
       playerX = W / 2; obstacles = []; frame = 0; points = 0; lastTime = 0;
       setScore(0);
     };
+    resetGame.current = reset;
 
     const loop = (time: number) => {
       animation = requestAnimationFrame(loop);
@@ -128,7 +130,7 @@ export default function NeonDriftPage() {
   }, []);
 
   const start = () => {
-    if (mode === "over") setScore(0);
+    if (mode === "over" || mode === "ready") resetGame.current?.();
     setMode("playing");
   };
 
