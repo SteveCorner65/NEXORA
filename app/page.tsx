@@ -111,7 +111,7 @@ export default function Home() {
           {filtered.map((game, index) => <article className="game-card" key={game.title}>
             <div className="game-art-wrap"><GameArt game={game}/><span className="card-play"><Play size={17} fill="currentColor"/></span>{game.featured && <span className="featured-label">FEATURED</span>}</div>
             <div className="game-info"><div><h3>{game.title}</h3><p>by <span>@{game.creator}</span></p></div><span className="player-count"><span/> {game.players}</span></div>
-            <div className="game-foot"><span>{game.genre}</span><button onClick={() => setNotice(`${game.title} is a showcase preview. Game publishing and playable builds are coming next.`)}>View game <ArrowRight size={14}/></button></div>
+            <div className="game-foot"><span>{game.genre}</span>{game.title === "Neon Drift" ? <a href="/play/neon-drift">Play now <ArrowRight size={14}/></a> : <button onClick={() => setNotice(`${game.title} is a showcase preview. More playable games are coming soon.`)}>Preview <ArrowRight size={14}/></button>}</div>
           </article>)}
           {filtered.length === 0 && <div className="empty-state"><Search size={25}/><strong>No worlds found</strong><span>Try another title or category.</span><button onClick={() => {setQuery("");setCategory("All games");}}>Clear filters</button></div>}
         </div>
