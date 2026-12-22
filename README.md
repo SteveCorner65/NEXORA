@@ -2,18 +2,24 @@
 
 **Play beyond the ordinary.**
 
-Nexora is an open-source platform concept for discovering, creating, remixing, playing, and publishing browser games. The long-term goal is an AI-assisted game studio connected to a community-driven game library.
+Nexora is an open-source platform for discovering, creating, remixing, playing, and publishing browser games. The long-term goal is an AI-assisted game studio connected to a community-driven game library.
 
 ## Current status
 
-The first milestone establishes the public discovery experience and the Next.js application foundation. Game cards are currently showcase entries; playable game builds, accounts, AI generation, remix workflows, and publishing infrastructure are planned milestones and are not represented as live features yet.
+- Public discovery experience and responsive Next.js application.
+- Neon Drift is the first playable browser-game demo.
+- GitHub Actions checks the application build on code changes.
+- A daily monitor checks the live homepage, Neon Drift route, and production build; failures create or update a GitHub issue.
+- Dependabot proposes weekly dependency and GitHub Actions updates.
+- Supabase database and access-control schema is prepared in `supabase/schema.sql`.
+
+Accounts, the connected admin dashboard, public creator publishing, AI generation, and remix workflows are still under development. The initial showcase cards are not all playable games.
 
 ## Stack
 
-- Next.js App Router
-- React and TypeScript
-- CSS design system
-- Lucide icons
+- Next.js App Router, React, and TypeScript
+- CSS design system and Lucide icons
+- Supabase (database and authentication foundation)
 - Planned: Phaser for 2D games, Three.js for 3D experiences, Monaco for code editing
 
 ## Local development
@@ -27,18 +33,20 @@ Open http://localhost:3000.
 
 ## Roadmap
 
-1. Platform shell and game discovery
-2. Browser game runtime and real playable demos
-3. Studio project workspace and editor
-4. AI-assisted generation and iteration
-5. Safe build, preview, and publishing pipeline
-6. Accounts, remixing, and community features
+1. Platform shell, discovery, and playable demos
+2. Supabase authentication and protected owner dashboard
+3. Game catalogue management and secure publishing
+4. Studio project workspace and editor
+5. AI-assisted generation and iteration
+6. Safe build, preview, and publishing pipeline
+7. Creator profiles, remixing, and community features
 
 ## Project principles
 
 - Prefer free and open-source infrastructure where practical.
 - Keep game execution isolated from the platform UI.
-- Never expose provider API keys in client-side code.
+- Never expose provider service-role keys or API secrets in client-side code.
+- Apply database Row Level Security to all user data.
 - Make clear which features are live, experimental, or planned.
 
 Nexora is a work in progress.
