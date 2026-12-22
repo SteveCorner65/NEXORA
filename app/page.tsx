@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   ArrowRight, AudioLines, Blocks, Bot, ChevronDown, Compass, Flame,
   Gamepad2, Globe2, Layers3, Menu, Play, Plus, Search, Sparkles,
@@ -65,7 +66,7 @@ export default function Home() {
         </nav>
         <div className="top-actions">
           <button className="icon-button mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle menu">{mobileOpen ? <X size={20}/> : <Menu size={20}/>}</button>
-          <button className="sign-in" onClick={() => setNotice("Accounts are coming in a later release.")}>Sign in</button>
+          <Link className="sign-in" href="/login">Sign in</Link>
           <a className="button button-small button-primary" href="#studio"><Plus size={16}/> Create a game</a>
         </div>
       </header>
